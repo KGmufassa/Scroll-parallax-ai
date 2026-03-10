@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#38f91a",
+                        "background-light": "#f6f8f5",
+                        "background-dark": "#12230f",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .parallax-glow {
+            box-shadow: 0 0 40px -10px rgba(56, 249, 26, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/10 px-6 md:px-20 py-4 bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-8 flex items-center justify-center bg-primary/20 rounded-lg">
+<span class="material-symbols-outlined text-primary">layers</span>
+</div>
+<h2 class="text-slate-100 text-xl font-bold leading-tight tracking-tight">ParallaxStitch</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8 items-center">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors" href="#features">Features</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors" href="#how-it-works">How it Works</a>
+<a class="text-slate-300 hover:text-primary text-sm font-medium transition-colors" href="#">Showcase</a>
+</nav>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-background-dark text-sm font-bold transition-transform hover:scale-105 active:scale-95">
+<span>Get Started</span>
+</button>
+</div>
+</header>
+<main class="flex flex-col">
+<!-- Hero Section -->
+<section class="px-6 md:px-20 py-12 md:py-24">
+<div class="max-w-[1200px] mx-auto flex flex-col gap-12 lg:flex-row items-center">
+<div class="flex flex-col gap-8 lg:w-1/2">
+<div class="flex flex-col gap-4">
+<span class="text-primary font-bold tracking-widest text-xs uppercase bg-primary/10 w-fit px-3 py-1 rounded-full">AI-Powered Motion</span>
+<h1 class="text-slate-100 text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight">
+                                Transform Flat Images into <span class="text-primary">Immersive Depth</span>
+</h1>
+<p class="text-slate-400 text-lg md:text-xl max-w-[540px] leading-relaxed">
+                                Bring your photos to life with our advanced AI-driven layering technology. Create stunning 3D parallax motion in seconds, not hours.
+                            </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-8 bg-primary text-background-dark text-lg font-bold shadow-lg shadow-primary/20 transition-all hover:brightness-110">
+<span>Start Creating Now</span>
+</button>
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-8 border border-primary/30 text-slate-100 text-lg font-medium hover:bg-primary/5 transition-colors">
+<span>View Samples</span>
+</button>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="relative w-full aspect-square md:aspect-video rounded-2xl overflow-hidden parallax-glow group">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent z-10 pointer-events-none"></div>
+<img class="w-full h-full object-cover scale-110 transition-transform duration-700 group-hover:scale-100" data-alt="Abstract 3D digital landscape with glowing green lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzQTy6qy3FIIYu3go0RzZyl0HD8Te-8vcf9EhdwkwAGPg753YMn068PzZaZyHSoxpcQZ0AIT9bJJMw5RXPH12F4N1_9Jma9umNQQcRmE0tJ1U_mk6ywxDR6Q4whZ4pnV7EEYUtG1O7fnMNHLMA9EaPLoes94x09fRfNmDgy4kMbE7yePyhraREu1reMMmb292q623-COVRczgaOwXktJN3PEzxPdc4a9eMpC25rCF1QNABnINXgcw5W9wnEEocpYgay1rqYVoI5ZY"/>
+<!-- Visual Representation of Depth Layers -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[60%] border-2 border-primary/40 rounded-lg transform translate-z-10 translate-x-4 translate-y-4 backdrop-blur-sm bg-white/5 flex items-center justify-center">
+<span class="text-primary text-xs font-bold uppercase tracking-widest">Foreground Layer</span>
+</div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[80%] border-2 border-primary/20 rounded-lg transform -translate-z-10 -translate-x-4 -translate-y-4 flex items-end p-4">
+<span class="text-primary/60 text-xs font-bold uppercase tracking-widest">Background Depth</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Grid -->
+<section class="px-6 md:px-20 py-20 bg-primary/[0.02]" id="features">
+<div class="max-w-[1200px] mx-auto flex flex-col gap-12">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-slate-100 text-4xl md:text-5xl font-bold tracking-tight">
+                            Powerful Features for Creators
+                        </h2>
+<p class="text-slate-400 text-lg max-w-[720px]">
+                            Everything you need to create professional-grade parallax media effortlessly without needing expensive software.
+                        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex flex-col gap-6 rounded-2xl border border-primary/10 bg-primary/[0.03] p-8 hover:bg-primary/[0.05] transition-all group">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-slate-100 text-xl font-bold">AI Depth Mapping</h3>
+<p class="text-slate-400 leading-relaxed">Automatically generate highly accurate depth maps from any single 2D image using neural networks.</p>
+</div>
+</div>
+<div class="flex flex-col gap-6 rounded-2xl border border-primary/10 bg-primary/[0.03] p-8 hover:bg-primary/[0.05] transition-all group">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">auto_fix_high</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-slate-100 text-xl font-bold">Layer Extraction</h3>
+<p class="text-slate-400 leading-relaxed">Intelligently separate foreground and background elements with clean, automated masking.</p>
+</div>
+</div>
+<div class="flex flex-col gap-6 rounded-2xl border border-primary/10 bg-primary/[0.03] p-8 hover:bg-primary/[0.05] transition-all group">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">ios_share</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-slate-100 text-xl font-bold">Multi-Format Export</h3>
+<p class="text-slate-400 leading-relaxed">Export as high-quality MP4, seamless GIF, or interactive web components for any project.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="px-6 md:px-20 py-20" id="how-it-works">
+<div class="max-w-[1200px] mx-auto">
+<h2 class="text-slate-100 text-4xl font-bold mb-16 text-center">How It Works</h2>
+<div class="relative">
+<div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-[2px] bg-primary/20 -translate-x-1/2 hidden md:block"></div>
+<!-- Step 1 -->
+<div class="flex flex-col md:flex-row items-center gap-12 mb-20 relative">
+<div class="md:w-1/2 md:text-right">
+<h3 class="text-slate-100 text-2xl font-bold mb-4">Upload Your Media</h3>
+<p class="text-slate-400 text-lg">Simply drag and drop any high-resolution JPG or PNG. Our engine immediately begins analyzing the spatial data.</p>
+</div>
+<div class="z-10 w-16 h-16 rounded-full bg-background-dark border-4 border-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-2xl">upload_file</span>
+</div>
+<div class="md:w-1/2">
+<div class="bg-primary/5 p-4 rounded-xl border border-primary/10">
+<div class="h-32 rounded-lg border-2 border-dashed border-primary/20 flex items-center justify-center bg-background-dark">
+<span class="material-symbols-outlined text-primary/40 text-4xl">add_photo_alternate</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col md:flex-row-reverse items-center gap-12 mb-20 relative">
+<div class="md:w-1/2 md:text-left">
+<h3 class="text-slate-100 text-2xl font-bold mb-4">Fine-Tune Depth</h3>
+<p class="text-slate-400 text-lg">Use intuitive sliders to adjust the focal point and depth intensity. Preview motion in real-time as you tweak.</p>
+</div>
+<div class="z-10 w-16 h-16 rounded-full bg-background-dark border-4 border-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-2xl">tune</span>
+</div>
+<div class="md:w-1/2">
+<div class="bg-primary/5 p-6 rounded-xl border border-primary/10 flex flex-col gap-4">
+<div class="h-2 w-full bg-primary/10 rounded-full relative">
+<div class="absolute left-0 top-0 h-full w-2/3 bg-primary rounded-full"></div>
+<div class="absolute left-[66%] top-1/2 -translate-y-1/2 w-4 h-4 bg-primary rounded-full shadow-lg shadow-primary/40"></div>
+</div>
+<div class="h-2 w-full bg-primary/10 rounded-full relative">
+<div class="absolute left-0 top-0 h-full w-1/3 bg-primary rounded-full"></div>
+<div class="absolute left-[33%] top-1/2 -translate-y-1/2 w-4 h-4 bg-primary rounded-full shadow-lg shadow-primary/40"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col md:flex-row items-center gap-12 relative">
+<div class="md:w-1/2 md:text-right">
+<h3 class="text-slate-100 text-2xl font-bold mb-4">Export &amp; Share</h3>
+<p class="text-slate-400 text-lg">Download your creation in the format that fits your platform. Perfect for social media, websites, or digital art.</p>
+</div>
+<div class="z-10 w-16 h-16 rounded-full bg-background-dark border-4 border-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-2xl">download</span>
+</div>
+<div class="md:w-1/2">
+<div class="bg-primary/5 p-4 rounded-xl border border-primary/10 flex justify-center gap-4">
+<div class="px-4 py-2 bg-background-dark rounded border border-primary/20 text-xs font-bold text-primary">.MP4</div>
+<div class="px-4 py-2 bg-background-dark rounded border border-primary/20 text-xs font-bold text-primary">.GIF</div>
+<div class="px-4 py-2 bg-background-dark rounded border border-primary/20 text-xs font-bold text-primary">.WEBM</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="px-6 md:px-20 py-24">
+<div class="max-w-[1000px] mx-auto rounded-[2rem] bg-gradient-to-br from-primary/20 to-transparent border border-primary/20 p-12 md:p-20 text-center flex flex-col items-center gap-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-[100px] -mr-32 -mt-32"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/10 rounded-full blur-[100px] -ml-32 -mb-32"></div>
+<h2 class="text-slate-100 text-4xl md:text-6xl font-bold tracking-tight z-10">Ready to add a <span class="text-primary">New Dimension?</span></h2>
+<p class="text-slate-400 text-xl max-w-[600px] z-10 leading-relaxed">
+                        Join thousands of designers and creators who are pushing the boundaries of static imagery with ParallaxStitch.
+                    </p>
+<button class="flex min-w-[240px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-16 px-10 bg-primary text-background-dark text-xl font-black shadow-2xl shadow-primary/30 transition-all hover:scale-105 active:scale-95 z-10">
+<span>Get Started Free</span>
+</button>
+<p class="text-slate-500 text-sm z-10">No credit card required • Free 7-day trial of Pro features</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="px-6 md:px-20 py-12 border-t border-primary/10 bg-background-dark">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3 text-primary opacity-80">
+<span class="material-symbols-outlined">layers</span>
+<span class="text-lg font-bold text-slate-100">ParallaxStitch</span>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="text-slate-500 text-sm">
+                    © 2024 ParallaxStitch AI. All rights reserved.
+                </div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

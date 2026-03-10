@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ParallaxStitch - Creator Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#38f91a",
+                        "background-light": "#f6f8f5",
+                        "background-dark": "#12230f",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(56, 249, 26, 0.2);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="flex h-screen overflow-hidden">
+<!-- SideNavBar -->
+<aside class="w-64 flex-shrink-0 border-r border-primary/10 bg-slate-50 dark:bg-background-dark/50 flex flex-col">
+<div class="p-6 flex items-center gap-3">
+<div class="size-10 bg-primary rounded-lg flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined font-bold">layers</span>
+</div>
+<div>
+<h1 class="text-lg font-bold leading-tight tracking-tight dark:text-slate-100">ParallaxStitch</h1>
+<p class="text-xs text-primary font-medium uppercase tracking-wider">Creative Studio</p>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2 mt-4">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary/10 text-primary border border-primary/20" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium text-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-primary/5 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">folder_open</span>
+<span class="font-medium text-sm">Projects</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-primary/5 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-medium text-sm">Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-primary/5 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium text-sm">Settings</span>
+</a>
+</nav>
+<div class="p-4 mt-auto">
+<div class="bg-primary/5 rounded-xl p-4 border border-primary/10">
+<p class="text-xs font-bold text-primary mb-2 uppercase tracking-widest">Storage</p>
+<div class="w-full bg-slate-200 dark:bg-slate-800 h-1.5 rounded-full mb-2">
+<div class="bg-primary h-full rounded-full w-3/4"></div>
+</div>
+<p class="text-[10px] text-slate-500">7.2 GB of 10 GB used</p>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col overflow-hidden">
+<!-- Header -->
+<header class="h-16 border-b border-primary/10 flex items-center justify-between px-8 bg-white/50 dark:bg-background-dark/50 backdrop-blur-md z-10">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-bold">Creator Dashboard</h2>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800/50 border-none rounded-lg focus:ring-1 focus:ring-primary w-64 text-sm placeholder:text-slate-500" placeholder="Search projects..." type="text"/>
+</div>
+<button class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="h-8 w-px bg-primary/10 mx-1"></div>
+<div class="flex items-center gap-3">
+<div class="text-right hidden sm:block">
+<p class="text-xs font-bold">Alex Rivera</p>
+<p class="text-[10px] text-primary">Pro Plan</p>
+</div>
+<div class="size-9 rounded-full bg-primary/20 border border-primary/30 overflow-hidden">
+<img alt="Profile avatar" data-alt="Portrait of a modern digital artist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzjP84IKhHMyHkZAxWmyzbSEc7oNViRcMihhy9S_gI4okDbjsUBNAxYRC_MBOk5VPWuKO8yCtwZdqXd5WgHjsTEx1jZacprYECn2LxYYSHCjVD3G-DSTFwaWr0J6PJ2gygyincNbI0fuqJ5y0eWnJWo-s21vOFfpeQ4JZd_918QLewqp82YkZy0GFNVEQk1vyumTUnVSUVCl_bPMymd9uOk7yBpiqztHBmGwKG0qXgKmQvIf6xE3Y4c9ak6Tu2QFEseOr6I_7UGOw"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Scrollable Dashboard Content -->
+<div class="flex-1 overflow-y-auto custom-scrollbar p-8">
+<div class="max-w-6xl mx-auto space-y-8">
+<!-- Welcome Section -->
+<div>
+<h3 class="text-3xl font-black tracking-tight mb-2">Welcome back, <span class="text-primary">Creator</span></h3>
+<p class="text-slate-500 dark:text-slate-400">Ready to stitch some depth into your stories today?</p>
+</div>
+<!-- Bulk Upload Area -->
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary/20 to-primary/0 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative flex flex-col items-center justify-center py-12 px-6 border-2 border-dashed border-primary/30 rounded-xl bg-white/5 dark:bg-primary/5 hover:border-primary/60 hover:bg-primary/10 transition-all cursor-pointer">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center mb-4 text-primary">
+<span class="material-symbols-outlined text-4xl">cloud_upload</span>
+</div>
+<h4 class="text-xl font-bold mb-1">Bulk Upload Images</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-6 text-center max-w-sm">Drag and drop your image sequences here. We support high-res JPG, PNG, and RAW files.</p>
+<div class="flex gap-3">
+<button class="px-6 py-2.5 bg-primary text-background-dark font-bold rounded-lg text-sm hover:scale-105 transition-transform">
+                                Select Files
+                            </button>
+<button class="px-6 py-2.5 bg-slate-800/50 text-slate-100 font-bold rounded-lg text-sm hover:bg-slate-800 transition-all border border-primary/20">
+                                Import from Cloud
+                            </button>
+</div>
+</div>
+</div>
+<!-- Quick Stats -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="p-4 bg-white dark:bg-slate-800/40 rounded-xl border border-primary/5">
+<p class="text-xs text-slate-500 uppercase font-bold tracking-widest mb-1">Active Projects</p>
+<p class="text-2xl font-bold">12</p>
+</div>
+<div class="p-4 bg-white dark:bg-slate-800/40 rounded-xl border border-primary/5">
+<p class="text-xs text-slate-500 uppercase font-bold tracking-widest mb-1">Total Stitches</p>
+<p class="text-2xl font-bold">148</p>
+</div>
+<div class="p-4 bg-white dark:bg-slate-800/40 rounded-xl border border-primary/5">
+<p class="text-xs text-slate-500 uppercase font-bold tracking-widest mb-1">Views</p>
+<p class="text-2xl font-bold text-primary">2.4k</p>
+</div>
+<div class="p-4 bg-white dark:bg-slate-800/40 rounded-xl border border-primary/5">
+<p class="text-xs text-slate-500 uppercase font-bold tracking-widest mb-1">Status</p>
+<div class="flex items-center gap-2">
+<div class="size-2 rounded-full bg-primary animate-pulse"></div>
+<p class="text-sm font-bold">Rendering (2)</p>
+</div>
+</div>
+</div>
+<!-- Recent Projects Grid -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold flex items-center gap-2">
+                            Recent Projects
+                            <span class="px-2 py-0.5 bg-primary/20 text-primary text-[10px] rounded-full uppercase">Updated 2m ago</span>
+</h3>
+<a class="text-sm text-primary font-medium hover:underline" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Project Card 1 -->
+<div class="group rounded-xl overflow-hidden border border-primary/10 bg-slate-50 dark:bg-slate-800/40 hover:border-primary/40 transition-all">
+<div class="aspect-video relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Deep forest landscape with parallax layers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_PP0UmbdZSrWBXthurw5I69TYQu4MB7f4J7V5cEdbAwPa7mN5xz8T7fQ3eE2X0HiL6MiIwy6s9p9XWKgNkbDfzboIMOrUm5JaeUZfkhzsu6hm9qNbVKN2f_lf6qr8RDg78gKBCadQ3MKf1zBg8HrApsFCXnSl-RYmJNisS2poP7Jdm6N040kminScCRV9XW6wQv4ifwYYfrSN84h2-SLS3qR_-SC-tT7S92ifTebXFv0pWH9x9_RVp_fGH9IiDb-bINx84ZBjzWM"/>
+<div class="absolute top-3 left-3 z-20 flex gap-2">
+<span class="px-2 py-1 rounded bg-primary/80 text-background-dark text-[10px] font-bold">PARALLAX</span>
+</div>
+<div class="absolute bottom-3 left-3 z-20">
+<h5 class="text-white font-bold text-sm">Forest Depth Exploration</h5>
+<p class="text-slate-300 text-[10px]">Stitched 2h ago</p>
+</div>
+<button class="absolute right-3 bottom-3 z-20 size-8 rounded-full bg-primary text-background-dark flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">play_arrow</span>
+</button>
+</div>
+<div class="p-4 flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="size-6 rounded-full border border-background-dark bg-slate-200"></div>
+<div class="size-6 rounded-full border border-background-dark bg-slate-400"></div>
+</div>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer text-lg">share</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer text-lg">more_vert</span>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group rounded-xl overflow-hidden border border-primary/10 bg-slate-50 dark:bg-slate-800/40 hover:border-primary/40 transition-all">
+<div class="aspect-video relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Golden sunlight through trees in 3D parallax" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-KnDgVSJtg0KUKFuon55Y2MFt7-fkRGlXJ6s-UKUueuw5nw8OskS_lkxqFM7bAVOZLrwEleBglNO6avaoR5gztI14A4Iiu-zDXaKoP7STUJaUrZKbhpqJoKy7v2kYi1HQ_2YVJVzQFbnzWs1tksQlh1GQUqfx7_e6Dn2WdsFL3Z7FgO8nfPk7JMe6pcOpeWGLtMTu2g1VhJPxhL_dzFOsUqLhcQgfzZE3flxiq39BVEcFcZOWNkHXKLtCsdSAZ3ohEmMn3uKSQU4"/>
+<div class="absolute top-3 left-3 z-20 flex gap-2">
+<span class="px-2 py-1 rounded bg-yellow-400/80 text-background-dark text-[10px] font-bold">RENDERING</span>
+</div>
+<div class="absolute bottom-3 left-3 z-20">
+<h5 class="text-white font-bold text-sm">Golden Hour Woods</h5>
+<p class="text-slate-300 text-[10px]">68% completed</p>
+</div>
+</div>
+<div class="p-4">
+<div class="w-full bg-slate-200 dark:bg-slate-700 h-1 rounded-full overflow-hidden">
+<div class="bg-yellow-400 h-full w-[68%]"></div>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="group rounded-xl overflow-hidden border border-primary/10 bg-slate-50 dark:bg-slate-800/40 hover:border-primary/40 transition-all">
+<div class="aspect-video relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Mountain range parallax animation thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkn0Rkcd5v73RAcuR8STEXani2upFCDeXPB2kidK6wnOmQMz3n6_DGAJYazFeKx_9K13Xv8JCus-Roq_nfnjBNF99R7Z8f0NDjWIuwj0lKWkg5zPuA-KSyg9yrTwe3_4tw3TsvWVQD3U4KgQYvWDxXqrkCeuPBxvsWIER8m0-t8yTiUyY02diN-DG8vRx2W2-r8ndFq_ySDaLtzo0JqwbvYBPGEJntZ--EFkIjBmBelODsoJ9BiTAeotPwXLE6cbzvX3BFMw4Yyw0"/>
+<div class="absolute top-3 left-3 z-20 flex gap-2">
+<span class="px-2 py-1 rounded bg-primary/80 text-background-dark text-[10px] font-bold">PARALLAX</span>
+</div>
+<div class="absolute bottom-3 left-3 z-20">
+<h5 class="text-white font-bold text-sm">Summit Peak Stitches</h5>
+<p class="text-slate-300 text-[10px]">Stitched yesterday</p>
+</div>
+<button class="absolute right-3 bottom-3 z-20 size-8 rounded-full bg-primary text-background-dark flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">play_arrow</span>
+</button>
+</div>
+<div class="p-4 flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="size-6 rounded-full border border-background-dark bg-primary/40"></div>
+</div>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer text-lg">share</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer text-lg">more_vert</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer-style Action -->
+<div class="flex flex-col sm:flex-row items-center justify-between p-6 rounded-xl bg-primary text-background-dark font-bold gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">bolt</span>
+<div>
+<p class="leading-none">Upgrade to Studio Plus</p>
+<p class="text-[10px] opacity-80">Unlimited high-res renders and cloud storage.</p>
+</div>
+</div>
+<button class="px-6 py-2 bg-background-dark text-primary rounded-lg text-sm whitespace-nowrap">Learn More</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,6 +1,6 @@
 ---
 description: Generate a highly technical implementation-ready PRD from current context
-agent: plan
+agent: build
 subtask: true
 ---
 
@@ -55,4 +55,3 @@ Phase: [CURRENT_COMMAND_PHASE]
 Last Updated: [CURRENT_TIMESTAMP]
 
 Save changes.
-

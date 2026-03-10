@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/styles/tokens.css"],"sourcesContent":[":root {\n  --color-primary: #38f91a;\n  --color-background-light: #f6f8f5;\n  --color-background-dark: #12230f;\n  --color-slate-50: #f8fafc;\n  --color-slate-100: #f1f5f9;\n  --color-slate-200: #e2e8f0;\n  --color-slate-300: #cbd5e1;\n  --color-slate-400: #94a3b8;\n  --color-slate-500: #64748b;\n  --color-slate-600: #475569;\n  --color-slate-700: #334155;\n  --color-slate-800: #1e293b;\n  --color-slate-900: #0f172a;\n  --font-display: \"Space Grotesk\", sans-serif;\n  --radius-sm: 0.25rem;\n  --radius-lg: 0.5rem;\n  --radius-xl: 0.75rem;\n  --radius-full: 9999px;\n  --space-1: 0.25rem;\n  --space-2: 0.5rem;\n  --space-3: 0.75rem;\n  --space-4: 1rem;\n  --space-6: 1.5rem;\n  --space-8: 2rem;\n}\n"],"names":[],"mappings":"AAAA"}}]
+}

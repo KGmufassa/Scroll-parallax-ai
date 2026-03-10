@@ -1,6 +1,6 @@
 ---
 description: Perform a final quality assurance review of the system.
-agent: plan
+agent: build
 subtask: true
 ---
 

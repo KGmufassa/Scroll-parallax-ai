@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings | ParallaxStitch</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#38f91a", "background-light": "#f6f8f5", "background-dark": "#12230f"}, fontFamily: {display: "Space Grotesk"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}}}};</script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav {
+            background-color: rgba(56, 249, 26, 0.1);
+            border-left: 3px solid #38f91a;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="flex min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="w-64 border-r border-primary/10 bg-background-light dark:bg-background-dark hidden md:flex flex-col sticky top-0 h-screen">
+<div class="p-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined font-bold">blur_on</span>
+</div>
+<span class="text-xl font-bold tracking-tight">ParallaxStitch</span>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-primary/5 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-primary/10 text-primary active-nav" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-primary/5 transition-colors" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-medium">Subscription</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-primary/5 transition-colors" href="#">
+<span class="material-symbols-outlined">security</span>
+<span class="font-medium">Security</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-primary/5 transition-colors" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-medium">Notifications</span>
+</a>
+</nav>
+<div class="p-4 mt-auto border-t border-primary/10">
+<div class="flex items-center gap-3 p-2">
+<div class="w-10 h-10 rounded-full bg-slate-800 border border-primary/30" data-alt="User profile avatar portrait" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1I1uPKgz_iPzSGwIqkF0e2iBzY2fahvP8SOVoI9DDhMLMXEN4Oyn6VONcOhTcSxfnEMFUrp4xRg7KTVhg7D9RvMrXd0bH5fXAZgTJRt5ZIEii_YTwVKNPLCQbe3ndgd2Wohs5fOVDeAwUqLmXCq3ITt1EUUzYF_24UEJBw-P_CfIS11O1rCH3BNlJcEH6kkHb_3SULjMzrOT5UqMNLMt-M7myHOh7oG7eeGY_I_jqhYhiz1RTZ_v0ljGf62dUdE5Ub4NJD_h8SUc'); background-size: cover;"></div>
+<div class="flex flex-col">
+<span class="text-sm font-bold truncate">Alex Rivest</span>
+<span class="text-xs text-primary">Pro Plan</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-6 md:p-12 max-w-5xl mx-auto w-full">
+<header class="mb-10">
+<h1 class="text-4xl font-black tracking-tight mb-2">Account Settings</h1>
+<p class="text-slate-500 dark:text-slate-400">Manage your profile, billing information, and security preferences.</p>
+</header>
+<div class="space-y-8">
+<!-- Profile Section -->
+<section class="bg-white dark:bg-slate-900/40 rounded-xl border border-slate-200 dark:border-primary/10 shadow-sm overflow-hidden">
+<div class="p-6 border-b border-slate-200 dark:border-primary/10 flex justify-between items-center">
+<div>
+<h2 class="text-xl font-bold">Profile Information</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Update your public profile details.</p>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-background-dark px-4 py-2 rounded-lg text-sm font-bold transition-all">
+                            Save Changes
+                        </button>
+</div>
+<div class="p-6 space-y-6">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="relative group">
+<div class="w-24 h-24 rounded-2xl bg-slate-800 border-2 border-primary overflow-hidden" data-alt="Profile photo of user" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDoerGsadE8TFlaAs8ZBo8wxwiNjmqxN6SvhqnTpHl_zC7NM1XGa5t7PagxArxuI5m-SLdcd0bSruAzigB3EetriuOC6Gj5Abbqgpn9VIR8gpwcp7P5lHzR8WKhoSpRh4l0KC4cq5gQLL8mb6nzmhPyI9OoBcrZzbl2vbKHhjBz_iV2sxHNZSHXtB_QS-uCA8wvt2Z1K0D91az46YIbcwj7tVBjhFXf9PjH8SJVXGFMT-xAR9gko0VGhKWC_kVBsG55WKvHJ5H8bL0'); background-size: cover;"></div>
+<button class="absolute -bottom-2 -right-2 bg-slate-900 border border-primary/30 text-primary p-1.5 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</button>
+</div>
+<div class="flex-1 grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-400">Display Name</label>
+<input class="w-full bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-primary/20 rounded-lg px-4 py-2.5 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" type="text" value="Alex Rivest"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-400">Email Address</label>
+<input class="w-full bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-primary/20 rounded-lg px-4 py-2.5 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" type="email" value="alex@parallaxstitch.ai"/>
+</div>
+<div class="space-y-2 md:col-span-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-400">Short Bio</label>
+<textarea class="w-full bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-primary/20 rounded-lg px-4 py-2.5 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" rows="3">Digital artist and parallax enthusiast focusing on 3D environments.</textarea>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Subscription Section -->
+<section class="bg-white dark:bg-slate-900/40 rounded-xl border border-slate-200 dark:border-primary/10 shadow-sm overflow-hidden">
+<div class="p-6 border-b border-slate-200 dark:border-primary/10">
+<h2 class="text-xl font-bold">Subscription &amp; Billing</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Manage your active plan and payment methods.</p>
+</div>
+<div class="p-6">
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">workspace_premium</span>
+</div>
+<div>
+<h3 class="font-bold text-lg">Parallax Pro Plan</h3>
+<p class="text-sm text-slate-500 dark:text-primary/70">Renews on Oct 12, 2024 for $19.99/mo</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="px-4 py-2 border border-primary/30 text-primary rounded-lg text-sm font-bold hover:bg-primary/10 transition-colors">Upgrade Plan</button>
+<button class="px-4 py-2 bg-slate-900 text-slate-300 rounded-lg text-sm font-bold hover:bg-slate-800 transition-colors">Manage Billing</button>
+</div>
+</div>
+<div class="mt-8 space-y-4">
+<h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Payment Method</h4>
+<div class="flex items-center justify-between p-4 bg-slate-50 dark:bg-slate-800/30 rounded-lg border border-slate-200 dark:border-primary/5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">credit_card</span>
+<span class="font-medium">•••• •••• •••• 4242</span>
+<span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded">Default</span>
+</div>
+<button class="text-sm text-primary font-bold hover:underline">Edit</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Security Section -->
+<section class="bg-white dark:bg-slate-900/40 rounded-xl border border-slate-200 dark:border-primary/10 shadow-sm overflow-hidden">
+<div class="p-6 border-b border-slate-200 dark:border-primary/10">
+<h2 class="text-xl font-bold">Security</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Control your account security and authentication.</p>
+</div>
+<div class="p-6 divide-y divide-slate-200 dark:divide-primary/10">
+<div class="py-4 flex justify-between items-center">
+<div>
+<p class="font-bold">Password</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Last updated 3 months ago</p>
+</div>
+<button class="text-primary font-bold text-sm border border-primary/30 px-4 py-2 rounded-lg hover:bg-primary/5">Change Password</button>
+</div>
+<div class="py-4 flex justify-between items-center">
+<div>
+<p class="font-bold">Two-Factor Authentication</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Protect your account with an extra layer of security.</p>
+</div>
+<div class="relative inline-block w-12 h-6 rounded-full bg-primary/20 border border-primary/40 cursor-pointer">
+<div class="absolute left-1 top-1 w-4 h-4 bg-primary rounded-full transform translate-x-6"></div>
+</div>
+</div>
+<div class="py-4 flex justify-between items-center">
+<div>
+<p class="font-bold text-red-500">Delete Account</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Permanently remove your account and all data.</p>
+</div>
+<button class="text-red-500 font-bold text-sm hover:underline">Deactivate Account</button>
+</div>
+</div>
+</section>
+</div>
+<footer class="mt-12 py-6 border-t border-primary/10 text-center">
+<p class="text-xs text-slate-500 dark:text-slate-400">
+                    © 2024 ParallaxStitch AI. All rights reserved. 
+                    <a class="hover:text-primary mx-2" href="#">Privacy Policy</a> • 
+                    <a class="hover:text-primary mx-2" href="#">Terms of Service</a>
+</p>
+</footer>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,9 @@
+{
+  "/(app)/dashboard/page": "/dashboard",
+  "/(app)/settings/page": "/settings",
+  "/(auth)/signup/page": "/signup",
+  "/(marketing)/demo/page": "/demo",
+  "/(marketing)/page": "/",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found"
+}

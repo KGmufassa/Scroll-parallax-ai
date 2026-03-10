@@ -1,6 +1,6 @@
 ---
 description: Validate that the codebase follows the defined system architecture.
-agent: plan
+agent: build
 subtask: true
 ---
 

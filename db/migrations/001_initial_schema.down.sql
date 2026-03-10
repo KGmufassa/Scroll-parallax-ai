@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS audit_logs;
+DROP TABLE IF EXISTS usage_records;
+DROP TABLE IF EXISTS subscriptions;
+DROP TABLE IF EXISTS published_links;
+DROP TABLE IF EXISTS scene_configs;
+DROP TABLE IF EXISTS generation_jobs;
+DROP TABLE IF EXISTS project_images;
+DROP TABLE IF EXISTS projects;
+DROP TABLE IF EXISTS user_roles;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS tenants;

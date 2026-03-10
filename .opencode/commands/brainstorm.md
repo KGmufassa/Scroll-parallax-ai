@@ -1,6 +1,6 @@
 ---
 description: Interactive product discovery and idea refinement
-agent: plan
+agent: build
 subtask: false
 ---
 
